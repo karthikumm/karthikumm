@@ -22,7 +22,7 @@
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/karthikumm/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/karthikumm/-cse103-lab-LAB3)
 
 Git workflows, API interaction, and Markdown documentation
 
