@@ -189,9 +189,7 @@ My GitHub profile repository.
 
 <br/><br/>
 
-**INSTAGRAM:** @karthikumm
 
-**DISCORD:** @karthikumm
 
 <br/><br/>
 
